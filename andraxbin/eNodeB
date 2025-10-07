@@ -1,0 +1,5 @@
+#!/bin/bash
+
+cd /opt/ANDRAX/gw-tester
+
+/opt/ANDRAX/gw-tester/enb "$@"
